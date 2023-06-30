@@ -24,7 +24,7 @@
 
 <div>
   <p align="center">
-    <a href="#sample">View Demo</a>
+    <a href="https://sciz.site">Live Site</a>
     ·
     <a href="https://github.com/Ze-Austin/scissor/issues">Report Bug</a>
     ·
