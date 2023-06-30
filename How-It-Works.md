@@ -9,9 +9,10 @@
       <a href="#setup">Setup</a>
       <ul>
         <li><a href="#built-with">Built With</a></li>
+        <li><a href="#codebase-structure">Codebase Structure</a></li>
         <li><a href="#database">Database</a></li>
         <li><a href="#domain">Domain</a></li>
-        <li><a href="#hosting">Hosting</a></li>
+        <li><a href="#deployment">Deployment</a></li>
       </ul>
     </li>
     <li>
@@ -61,11 +62,30 @@
 ![CSS3][css3]
 ![SQLite][sqlite]
 
+## Codebase Structure
+
+The Scissor project follows a common codebase structure for web apps built with Python. The main components and directories include:
+
+* ```website```: Contains the site's logic and routes.
+  * ```__init__.py```:  Configuration file for the application.
+* ```static ```: Contains static files such as CSS, logos, and screenshots.
+* ```templates```: Contains HTML templates for rendering web pages.
+* ```scissor```: Contains the virtual environment's files.
+* ```migrations```: Manages database migrations using Flask-Migrate.
+* ```requirements.txt```: Lists the required Python dependencies.
+
+
 ## Database
+
+Scissor uses an online PostgreSQL database, a free service from [Render](https://render.com/docs/databases). The two tables/models in the database are User and Link, which respectively store user details and URL-related data.
 
 ## Domain
 
-## Hosting
+The [sciz.site](https://sciz.site/) domain was purchased from [namecheap](https://www.namecheap.com/domains/).
+
+## Deployment
+
+The Scissor web service is deployed automatically on [Render](https://render.com/docs/web-services) from [the GitHub repository](https://github.com/Ze-Austin/scissor).
 
 <p align="right"><a href="#wiki-top">back to top</a></p>
 
@@ -73,11 +93,19 @@
 
 # Authentication
 
+Users are required to be logged in to use the website. This is to enable the database to map generated links and QR codes to the specific users who created them; thus making sure that each user can only view, edit or delete the links they created.
+
+* Routes: [sign up](https://sciz.site/signup) . [log in](https://sciz.site/login) . [log out](https://sciz.site/logout)
+
+If an unauthenticated user tries to access a protected route, they get redirected to the [login](https://sciz.site/login) page with an error message.
+
 <p align="right"><a href="#wiki-top">back to top</a></p>
 
 ---
 
 # Link Shortening
+
+This is the main purpose of the Scissor web app, so a URL-shortening form is displayed on the [homepage](https://sciz.site/) if the user is logged in. 
 
 <p align="right"><a href="#wiki-top">back to top</a></p>
 
