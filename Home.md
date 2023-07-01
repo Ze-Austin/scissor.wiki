@@ -24,6 +24,9 @@
 
 <div>
   <p align="center">
+    <a href="https://github.com/Ze-Austin/scissor/wiki/How-It-Works"><strong>How Scissor Works »</strong></a>
+    <br />
+    <br />
     <a href="https://sciz.site">Live Site</a>
     ·
     <a href="#sample">View Demo</a>
@@ -84,6 +87,8 @@ This tool was built as a capstone project by <a href="https://www.github.com/Ze-
 Live Site: [sciz.site](https://www.sciz.site)
 
 Open Source Collaboration: [Scissor on Github](https://github.com/Ze-Austin/scissor)
+
+Implementation Details: [How It Works](https://github.com/Ze-Austin/scissor/wiki/How-It-Works)
 
 <p align="right"><a href="#wiki-top">back to top</a></p>
 
