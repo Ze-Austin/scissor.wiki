@@ -82,13 +82,13 @@ Scissor is a simple tool that makes URLs as short as possible, as "brief is the 
 
 Scissor converts long URLs into easily sharable QR codes and short, customizable links.
 
+Learn more about how Scissor works here: [How It Works](https://github.com/Ze-Austin/scissor/wiki/How-It-Works).
+
 This tool was built as a capstone project by <a href="https://www.github.com/Ze-Austin">Ze Austin</a>, a Backend Engineering student at <a href="https://altschoolafrica.com/schools/engineering">AltSchool Africa</a> who's learning to create magic with Python.
 
 Live Site: [sciz.site](https://www.sciz.site)
 
 Open Source Collaboration: [Scissor on Github](https://github.com/Ze-Austin/scissor)
-
-Implementation Details: [How It Works](https://github.com/Ze-Austin/scissor/wiki/How-It-Works)
 
 <p align="right"><a href="#wiki-top">back to top</a></p>
 
